@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "937589115247",
+    "project_id": "authenticateivanapp",
+    "storage_bucket": "authenticateivanapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:937589115247:android:73a911922094f355ab409a",
+        "android_client_info": {
+          "package_name": "com.example.test_tecnico"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "937589115247-3s2bk32u88naum1cf0qp2d09g606jno3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6WNyL8jafXygtY2NEvj2BdkDlLX3Teos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "937589115247-3s2bk32u88naum1cf0qp2d09g606jno3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
